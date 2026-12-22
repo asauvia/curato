@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-paper: #fafaf9;
+  --color-ink: #0c0806;
+  --color-muted: #f1f0ed;
+  --color-muted-ink: #5c534d;
+  --color-hairline: #dcdbd6;
+  --color-signal: #2c965d;
+  --color-danger: #b42318;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #fafaf9;
+  color: #0c0806;
+  font-family: var(--font-sans);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Custom subtle grid pattern for architectural hero backdrop */
+.bg-hairline-grid {
+  background-image:
+    linear-gradient(to right, rgba(220, 219, 214, 0.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(220, 219, 214, 0.45) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
